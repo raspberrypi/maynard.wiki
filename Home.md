@@ -7,9 +7,9 @@ Maynard is a desktop environment designed for the Raspberry Pi (but not limited 
 Maynard is far for complete, but it's already starting to take a nice shape. Its goals are being functional, light and pretty.
 
 1. [Install Maynard on Raspbian](http://raspberrypi.collabora.co.uk/maynard.html)
-1. [Develop Maynard on a Raspberry Pi]()
-1. [Develop Maynard on your computer]()
-1. [Bug tracker]()
+1. [Develop Maynard on a Raspberry Pi](Develop-on-a-Raspberry-Pi)
+1. [Develop Maynard on your computer](Develop-on-a-computer)
+1. [Issue tracker](https://github.com/raspberrypi/maynard/issues)
 
 ## FAQ
 
