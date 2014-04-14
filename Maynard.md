@@ -1,0 +1,36 @@
+Maynard is a desktop environment designed for the Raspberry Pi (but not limited to it) running on Wayland.
+
+**TODO: Add videos here too?**
+
+Maynard is far for complete, but it's already starting to take a nice shape. Its goals are being functional, light and pretty.
+
+1. [Install Maynard on Raspbian](http://raspberrypi.collabora.co.uk/maynard.html)
+1. [Develop Maynard on a Raspberry Pi]()
+1. [Develop Maynard on your computer]()
+1. [Bug tracker]()
+
+## FAQ
+
+**Why a new desktop environment?**<br/>
+Exiting desktops are too heavy for a Raspberry Pi (KDE and Gnome) or they don't work on Wayland (LXDE).
+
+**What is Wayland?**<br/>
+Wayland is a protocol for a compositor to talk to its clients as well as a C library implementation of that protocol. Wayland is intended as a simpler replacement for X, easier to develop and maintain. See the <a href="http://wayland.freedesktop.org/">Wayland website</a>.
+
+**What is Weston?**<br/>
+Weston is the reference implementation of a Wayland compositor. The Weston compositor is a minimal and fast compositor and is suitable for many embedded and mobile use cases.
+
+**Do you need EGL for smooth animations?**<br/>
+No, Maynard doesn't use EGL.
+
+**Can I run Maynard on other hardware?**<br/>
+Sure, see **XXX** for instructions on how to run in on a desktop for instance.
+
+**Why this name?**<br/>
+To fit in the Wayland/Weston theme. See <a href="http://en.wikipedia.org/wiki/Wayland,_Massachusetts">Wayland, MA</a>, <a href="http://en.wikipedia.org/wiki/Weston,_Massachusetts">Weston, MA</a>, and <a href="http://en.wikipedia.org/wiki/Maynard,_Massachusetts">Maynard, MA</a>.
+
+**Who are the authors of Maynard?**<br/>
+See the <a href="https://github.com/raspberrypi/maynard/blob/master/AUTHORS">AUTHORS</a> file.</p>
+
+**Who sponsored Maynard?**<br/>
+Mainly the [Raspberry Pi Foundation](http://www.raspberrypi.org/) and [Collabora](http://www.collabora.co.uk).
