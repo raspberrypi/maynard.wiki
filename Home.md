@@ -1,3 +1,5 @@
+# Maynard
+
 Maynard is a desktop environment designed for the Raspberry Pi (but not limited to it) running on Wayland.
 
 **TODO: Add videos here too?**
