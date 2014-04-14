@@ -26,7 +26,7 @@ Weston is the reference implementation of a Wayland compositor. The Weston compo
 No, Maynard doesn't use EGL.
 
 **Can I run Maynard on other hardware?**<br/>
-Sure, see **XXX** for instructions on how to run in on a desktop for instance.
+Sure, see the instructions on [how to run it on a normal computer](Develop-on-a-computer) for instance.
 
 **Why this name?**<br/>
 To fit in the Wayland/Weston theme. See <a href="http://en.wikipedia.org/wiki/Wayland,_Massachusetts">Wayland, MA</a>, <a href="http://en.wikipedia.org/wiki/Weston,_Massachusetts">Weston, MA</a>, and <a href="http://en.wikipedia.org/wiki/Maynard,_Massachusetts">Maynard, MA</a>.
