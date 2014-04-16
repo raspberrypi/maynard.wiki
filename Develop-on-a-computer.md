@@ -1,1 +1,63 @@
-TODO
+Most of the Maynard development can be done on your computer without using a Raspberry Pi.
+
+<pre>
+$ apt-get install kdewallpapers
+$ cd .../.../... # where you want this stuff to be
+$ export PREFIX="$PWD/_inst"
+$ export PKG_CONFIG_PATH=$PREFIX/lib/pkgconfig:$PKG_CONFIG_PATH
+</pre>
+
+Compile and install wayland:
+<pre>
+$ git clone -b rpi-1.4.0 git://git.collabora.co.uk/git/raspberry-pi/wayland.git
+$ cd wayland
+$ ./autogen.sh --prefix $PREFIX
+$ make install
+$ cd ..
+</pre>
+
+Compile and install weston:
+<pre>
+$ git clone -b rpi-1.4.0 git@github.com:raspberrypi/weston.git
+$ cd weston
+$ ./autogen.sh --prefix $PREFIX --disable-setuid-install WESTON_SHELL_CLIENT=maynard
+$ make install
+$ cd ..
+</pre>
+
+Configure weston by adding this to <code>~/.config/weston.ini</code>:
+<pre>
+[core]
+modules=shell-helper.so
+
+[shell]
+focus-animation=dim-layer
+animation=zoom
+</pre>
+
+You don't strictly need to compile your own GTK+, but the rendering of semi-transparent elements will be messed up without. If you compile your own GTK+ you also need the themes. To compile GTK+ and themes:
+<pre>
+$ git clone -b rpi-3.10.2 git://git.collabora.co.uk/git/raspberry-pi/gtk+.git
+$ cd gtk+
+$ ./autogen.sh --prefix $PREFIX
+$ make install
+$ cd ..
+$ git clone -b rpi-3.9.91 git://git.collabora.co.uk/git/raspberry-pi/gnome-themes-standard.git
+$ cd gnome-themes-standard
+$ ./autogen.sh --prefix $PREFIX
+$ make install
+$ cd ..
+</pre>
+
+Compile and install maynard:
+<pre>
+$ git clone git@github.com:raspberrypi/weston.git
+$ cd maynard
+$ ./autogen.sh --prefix $PREFIX
+$ make install
+</pre>
+
+Launch maynard:
+<pre>
+./maynard
+</pre>
