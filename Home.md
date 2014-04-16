@@ -3,7 +3,7 @@
 Maynard is a desktop environment designed for the Raspberry Pi (but not limited to it) running on Wayland.
 
 Maynard is far for complete, but it's already starting to take a nice shape. Its goals are being functional, light and pretty.<br />
-Check a video of Maynard running on a PC:  <a href="https://www.youtube.com/embed/irrv8OA30Bs">YouTube</a>/<a href="http://people.collabora.com/~bari/rpi/maynard.webm">webm video file</a>; and of Maynard running on a Pi: <a href="https://www.youtube.com/watch?v=VPu_IMj9ZBI">YouTube</a>/<a href="http://people.collabora.com/~bari/rpi/maynard-pi.mp4">mp4 video file</a>.
+Check a video of Maynard running on a PC:  <a href="https://www.youtube.com/watch?v=irrv8OA30Bs">YouTube</a>/<a href="http://people.collabora.com/~bari/rpi/maynard.webm">webm video file</a>; and of Maynard running on a Pi: <a href="https://www.youtube.com/watch?v=VPu_IMj9ZBI">YouTube</a>/<a href="http://people.collabora.com/~bari/rpi/maynard-pi.mp4">mp4 video file</a>.
 
 1. [Install Maynard on Raspbian](http://raspberrypi.collabora.co.uk/maynard.html)
 1. [Develop Maynard on a Raspberry Pi](Develop-on-a-Raspberry-Pi)
