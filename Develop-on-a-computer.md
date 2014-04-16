@@ -1,9 +1,14 @@
 Most of the Maynard development can be done on your computer without using a Raspberry Pi.
 
+Install kdewallpapers. For instance, if you are on Debian or Ubuntu, do:
 <pre>
-$ apt-get install kdewallpapers
+$ sudo apt-get install kdewallpapers
+</pre>
+
+Setup the various paths you will need:
+<pre>
 $ cd .../.../... # where you want this stuff to be
-$ export PREFIX="$PWD/_inst"
+$ export PREFIX="$PWD/_inst" # where you want the installed stuff to be
 $ export PKG_CONFIG_PATH=$PREFIX/lib/pkgconfig:$PKG_CONFIG_PATH
 </pre>
 
