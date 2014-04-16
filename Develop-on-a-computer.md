@@ -56,7 +56,7 @@ $ cd ..
 
 Compile and install maynard:
 <pre>
-$ git clone git@github.com:raspberrypi/weston.git
+$ git clone git@github.com:raspberrypi/maynard.git
 $ cd maynard
 $ ./autogen.sh --prefix $PREFIX
 $ make install
