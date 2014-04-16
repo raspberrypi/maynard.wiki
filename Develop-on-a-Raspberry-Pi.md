@@ -19,7 +19,7 @@ git clone https://github.com/raspberrypi/maynard.git
 1. Compile Maynard (note that this is going to overwrite the Maynard copy installed from packages):
 <pre>
 cd maynard
-./autogen.sh --prefix /usr --libdir=/usr/lib/arm-linux-gnueabihf --libexecdir=/usr/lib/arm-linux-gnueabihf
+./autogen.sh --prefix=/usr --libdir=/usr/lib/arm-linux-gnueabihf --libexecdir=/usr/lib/arm-linux-gnueabihf
 make
 sudo make install
 </pre>
