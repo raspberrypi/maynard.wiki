@@ -13,7 +13,7 @@ Check a video of Maynard running on a PC:  <a href="https://www.youtube.com/watc
 ## FAQ
 
 **Why a new desktop environment?**<br/>
-Exiting desktops are too heavy for a Raspberry Pi (KDE and Gnome) or they don't work on Wayland (LXDE).
+Existing desktops are too heavy for a Raspberry Pi (KDE and Gnome) or they don't work on Wayland (LXDE).
 
 **What is Wayland?**<br/>
 Wayland is a protocol for a compositor to talk to its clients as well as a C library implementation of that protocol. Wayland is intended as a simpler replacement for X, easier to develop and maintain. See the <a href="http://wayland.freedesktop.org/">Wayland website</a>.
