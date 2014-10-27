@@ -30,7 +30,7 @@ $ make install
 $ cd ..
 </pre>
 
-Configure weston by adding this to <code>~/.config/weston.ini</code>, making sure to replace <code>$PREFIX</code> with the value set above:
+Configure weston by adding this to <code>~/.config/weston.ini</code>, making sure to replace <code>$PREFIX</code> with the value set above (as the expanded full path. E.g. <code>/home/user/_inst/libexec/maynard</code>):
 <pre>
 [core]
 modules=shell-helper.so
