@@ -25,17 +25,18 @@ Compile and install weston:
 <pre>
 $ git clone -b rpi-1.4.0 git@github.com:raspberrypi/weston.git
 $ cd weston
-$ ./autogen.sh --prefix $PREFIX --disable-setuid-install WESTON_SHELL_CLIENT=maynard
+$ ./autogen.sh --prefix $PREFIX --disable-setuid-install
 $ make install
 $ cd ..
 </pre>
 
-Configure weston by adding this to <code>~/.config/weston.ini</code>:
+Configure weston by adding this to <code>~/.config/weston.ini</code>, making sure to replace <code>$PREFIX</code> with the value set above:
 <pre>
 [core]
 modules=shell-helper.so
 
 [shell]
+client=$PREFIX/libexec/maynard
 focus-animation=dim-layer
 animation=zoom
 </pre>
