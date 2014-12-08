@@ -21,6 +21,8 @@ $ make install
 $ cd ..
 </pre>
 
+(If this step fails complaining about `'struct wl_list' has no member named 'link'` your weston is too old. Revert the commit cd1d58c3edd4b4989 in maynard and try again.)
+
 Compile and install weston:
 <pre>
 $ git clone -b rpi-1.4.0 git@github.com:raspberrypi/weston.git
