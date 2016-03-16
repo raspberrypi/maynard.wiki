@@ -53,20 +53,3 @@ Launch maynard:
 <pre>
 ./maynard
 </pre>
-
-## GTK opacity issue
-
-There is an issue in GTK+ with the rendering of semi-transparent elements being messed up. See [GTK+ bug #727452](https://bugzilla.gnome.org/show_bug.cgi?id=727452) for details. If you compile your own GTK+ you also need the themes. To compile GTK+ and themes:
-<pre>
-$ git clone git://git.gnome.org/gtk+
-$ cd gtk+
-$ curl "https://bug727452.bugzilla-attachments.gnome.org/attachment.cgi?id=273425" | patch -p1
-$ ./autogen.sh --prefix $PREFIX
-$ make install
-$ cd ..
-$ git clone git://git.gnome.org/gnome-themes-standard
-$ cd gnome-themes-standard
-$ ./autogen.sh --prefix $PREFIX
-$ make install
-$ cd ..
-</pre>
